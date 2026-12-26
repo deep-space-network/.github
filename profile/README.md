@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./dsn-patch.png" alt="Deep Space Network mission patch: Earth seen from above the pole, three ground stations each sending a striped beam into space" width="240">
+  <img src="./dsn-patch.png" alt="Deep Space Network patch: Earth in pixel art, seen from over Brazil, with three red stations and three striped beams turning around it into space" width="240">
 </p>
 
 <h1 align="center">Deep Space Network</h1>
